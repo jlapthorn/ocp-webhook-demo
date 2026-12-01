@@ -6,7 +6,7 @@ from flask import Flask, jsonify
 
 application = Flask(__name__)
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 STARTED = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
